@@ -1,0 +1,2 @@
+@import "tailwindcss";
+@theme { --color-brand: #d71920; --color-navy: #0f1f3d; --color-mist: #f5f6f8; --font-sans: "Segoe UI", system-ui, sans-serif; }
