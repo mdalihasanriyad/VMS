@@ -27,10 +27,9 @@ After the first successful `npm install`, commit `package-lock.json`, then run `
 # VMS
 
 
-MONGODB_URI=mongodb+srv://riyad501894_db_user:ad2Naiq3mgAUkNnd@robi.sgv07z5.mongodb.net/
+MONGODB_URI=mongodb+srv://riyad501894_db_user:@robi.sgv07z5.mongodb.net/
 JWT_SECRET=9ad72a396749a03fb32da3eb87e39a6867533a532a37b36c617752893b8257608bd35c127712734e6df0dd0d6648a9471d1f5ff3eec089602d12b0b68ab52025
 SEED_ADMIN_NAME=Riyad
 SEED_ADMIN_EMAIL=riyad501894@gmail.com
 SEED_ADMIN_PASSWORD='Mr0961@#Riyad'
 # ad2Naiq3mgAUkNnd
-# riyad501894_db_user
