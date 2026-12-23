@@ -15,7 +15,7 @@ Push to GitHub, import into Vercel, set MONGODB_URI and JWT_SECRET, allow access
 ## Backup and recovery
 Free Atlas clusters have no automated backups. Use a paid tier with backups, or run daily with MongoDB Database Tools:
 `mongodump --uri="$MONGODB_URI" --gzip --archive=robi-YYYY-MM-DD.gz`
-Restore into an empty test database first: `mongorestore --uri="$TEST_URI" --gzip --archive=FILE`
+Restore into an empty test database first: `mongorestore --uri="$TEST_URI" --gzip --archive=FILE.`
 Backups contain personal contact details: encrypt them and limit access.
 ## Before go-live
 - Use a separate database for testing and a database user limited to this application
