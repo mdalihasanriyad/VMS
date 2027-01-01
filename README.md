@@ -1,6 +1,6 @@
 # Robi Vehicle Distribution 
 Upgrading with existing data: run `npm run reserve` once.
-## Run locally (Node 24)
+## Run locally
 1. `npm install`
 2. Copy `.env.example` to `.env` and fill it in. JWT_SECRET: `openssl rand -hex 32`
 3. `npm run seed`
